@@ -1,6 +1,6 @@
-# German Bureaucracy Assistant
+# German Admin Assistant
 
-A small RAG (Retrieval-Augmented Generation) project that answers **English** questions about German bureaucracy using **official German and English government pages**, and cites its sources.
+A small RAG (Retrieval-Augmented Generation) project that answers **English** everyday admin questions in Germany (tax, insurance, registration, benefits) using **official German and English sources**, and cites them.
 
 Built by hand, with no LangChain or LlamaIndex, to understand each step of the pipeline. Everything runs locally and for free: no paid APIs, no cloud accounts.
 

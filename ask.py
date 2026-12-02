@@ -26,13 +26,13 @@ from sentence_transformers import SentenceTransformer
 
 MODEL_NAME = "intfloat/multilingual-e5-base"
 DB_DIR = "./db"
-COLLECTION = "german_bureaucracy"
+COLLECTION = "german_admin"
 OLLAMA_URL = "http://localhost:11434/api/chat"
 LLM = "qwen2.5:7b"
 TOP_K = 5
 
 SYSTEM_PROMPT = (
-    "You are an assistant that answers questions about German bureaucracy.\n"
+    "You are an assistant that answers everyday admin questions about living in Germany (tax, insurance, registration, benefits).\n"
     "Rules:\n"
     "- Answer ONLY using the numbered context passages provided. Do not use outside knowledge.\n"
     "- The passages may be in German or English. Always answer in English.\n"

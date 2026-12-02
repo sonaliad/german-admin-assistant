@@ -15,7 +15,7 @@ from sentence_transformers import SentenceTransformer
 
 MODEL_NAME = "intfloat/multilingual-e5-base"
 DB_DIR = "./db"
-COLLECTION = "german_bureaucracy"
+COLLECTION = "german_admin"
 
 
 def load_chunks(path="chunks.jsonl"):
