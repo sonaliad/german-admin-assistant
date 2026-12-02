@@ -1,0 +1,13 @@
+# Official sources, one URL per line. Lines starting with # are ignored.
+
+# --- Arbeitslosengeld ---
+https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/finanzielle-hilfen/arbeitslosengeld-anspruch-hoehe-dauer
+https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden
+https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99038006029000
+https://verwaltung.bund.de/leistungsverzeichnis/en/leistung/99038006029000
+https://willkommenszentrum.berlin.de/en/money-taxes/unemployment-benefit
+# SKIPPED (bot-protected by Radware, returns a captcha page):
+# https://www.make-it-in-germany.com/en/service/glossary/glossary-arbeitslosengeld
+
+# --- Anmeldung ---
+https://service.berlin.de/dienstleistung/120686/

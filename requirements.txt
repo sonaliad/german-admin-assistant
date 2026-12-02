@@ -1,0 +1,5 @@
+requests
+trafilatura
+sentence-transformers
+chromadb
+streamlit
