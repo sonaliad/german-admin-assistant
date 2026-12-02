@@ -4,7 +4,7 @@ A small RAG (Retrieval-Augmented Generation) project that answers **English** qu
 
 Built by hand, with no LangChain or LlamaIndex, to understand each step of the pipeline. Everything runs locally and for free: no paid APIs, no cloud accounts.
 
-**Topics:** Arbeitslosengeld (unemployment benefit), Anmeldung (address registration in Berlin). Tax is planned.
+**Topics:** tax (tax ID, ELSTER), health insurance while unemployed, Anmeldung (address registration in Berlin), Arbeitslosengeld (unemployment benefit).
 
 **Learning goal:** multilingual retrieval, meaning English questions over mostly German sources.
 
@@ -71,7 +71,7 @@ Ollama must be running (the app, or `ollama serve`). To add sources, put URLs in
 - [ ] Streamlit UI
 - [ ] Hybrid search (BM25 + vectors) and a reranker
 - [ ] 15 to 20 test questions, with retrieval quality measured before and after
-- [ ] Tax sources
+- [x] Tax sources (initial set added)
 - [ ] Results section in this README
 
 ## Project layout
