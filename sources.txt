@@ -1,13 +1,47 @@
 # Official sources, one URL per line. Lines starting with # are ignored.
 
+
+# https://www.make-it-in-germany.com/en/service/glossary/glossary-arbeitslosengeld
+
+# --- Health insurance while unemployed (Techniker Krankenkasse, a statutory insurer) ---
+https://www.tk.de/en/become-a-member/join-tk/health-insurance-unemployed-2169996
+# SKIPPED (need JavaScript / dynamic content, too little text with plain requests):
+# https://www.tk.de/techniker/versicherung/gut-versichert-in-jeder-lebenslage/wenn-sie-arbeitslos-sind-2000802
+# https://www.tk.de/en/become-a-member/join-tk/contribution-rate-2034364
+
+# --- Tax ---
+https://www.elster.de/eportal/helpGlobal?themaGlobal=help
+# DUPLICATE of the ELSTER page above (identical content):
+# https://www.elster.de/elsterweb/helpGlobal?themaGlobal=help_eop
+https://bzst.de/EN/Private_individuals/Tax_identification_number/FAQ/faq_tin_node.html
+https://www.berlin.de/sen/finanzen/steuern/informationen-fuer-steuerzahler-/faq-steuern/artikel.863160.php
+https://www.berlin.de/sen/finanzen/steuern/informationen-fuer-steuerzahler-/faq-steuern/artikel.16762.php
+https://service.berlin.de/dienstleistung/329123/
+
+# --- Health insurance and social security ---
+# SKIPPED (bot-protected, returns captcha page):
+# https://www.make-it-in-germany.com/en/living-in-germany/money-insurance/health-insurance
+# https://www.make-it-in-germany.com/en/living-in-germany/discover-germany/work-salary-social-security
+
+# --- Other everyday admin ---
+# SKIPPED (only navigation text extracted, content needs JavaScript):
+# https://www.arbeitsagentur.de/familie-und-kinder/kindergeld
+
+# --- Untested / probably poor: landing pages or lists with little answerable text ---
+# https://willkommenszentrum.berlin.de/en/
+# https://www.gkv-spitzenverband.de/service/krankenkassenliste/krankenkassen.jsp
+# https://www.deutsche-rentenversicherung.de
+# https://www.rundfunkbeitrag.de
+# https://verwaltung.bund.de
+# https://www.make-it-in-germany.com/en/working-in-germany/working-environment/salary-taxes-social-security
+
+
 # --- Arbeitslosengeld ---
 https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/finanzielle-hilfen/arbeitslosengeld-anspruch-hoehe-dauer
 https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden
 https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99038006029000
 https://verwaltung.bund.de/leistungsverzeichnis/en/leistung/99038006029000
 https://willkommenszentrum.berlin.de/en/money-taxes/unemployment-benefit
-# SKIPPED (bot-protected by Radware, returns a captcha page):
-# https://www.make-it-in-germany.com/en/service/glossary/glossary-arbeitslosengeld
 
 # --- Anmeldung ---
 https://service.berlin.de/dienstleistung/120686/

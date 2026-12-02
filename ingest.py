@@ -6,6 +6,7 @@ pages into ~1200-character chunks along paragraph boundaries (never mid-sentence
 and repeat the last paragraph of each chunk at the start of the next one
 ("overlap") so an idea that straddles a boundary isn't lost.
 """
+import hashlib
 import json
 import re
 import sys
@@ -61,6 +62,7 @@ def chunk_paragraphs(paras, size=CHUNK_SIZE, overlap=OVERLAP_PARAGRAPHS):
 def main():
     urls = read_sources()
     n_chunks = 0
+    seen = {}  # content hash -> first URL that had it
     with open("chunks.jsonl", "w", encoding="utf-8") as out:
         for url in urls:
             try:
@@ -73,7 +75,14 @@ def main():
                 print(f"[REJECT] {url}: only {len(text)} chars (< {MIN_TEXT_CHARS}), "
                       f"likely blocked or empty. Preview: {text[:80]!r}")
                 continue
-            lang = "en" if "/en/" in url else "de"
+            # Skip pages whose text is identical to one we already have.
+            digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
+            if digest in seen:
+                print(f"[DUPLICATE] {url}: same content as {seen[digest]}")
+                continue
+            seen[digest] = url
+
+            lang = "en" if "/en/" in url.lower() else "de"  # bzst.de uses "/EN/"
             chunks = chunk_paragraphs(split_paragraphs(text))
             for i, c in enumerate(chunks):
                 rec = {"id": f"{url}#{i}", "url": url, "title": title,
